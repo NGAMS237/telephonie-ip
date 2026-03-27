@@ -1,2 +1,2 @@
 # telephonie-ip
-Scripts et outils pour automatiser des tâches en administration systèmes et réseaux.
+Concepts et laboratoires liés à la téléphonie IP et aux systèmes de communication réseau.
